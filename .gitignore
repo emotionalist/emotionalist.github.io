@@ -1,0 +1,7 @@
+# 이 저장소에는 공개용 페이지 파일만 올린다
+*
+!.gitignore
+!.gitattributes
+!.nojekyll
+!index.html
+!*.pdf
